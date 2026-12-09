@@ -18,10 +18,9 @@ export const site = {
   hours: [{ days: 'Horario de atención', time: '[por confirmar]' }],
   mapQuery: 'Calle Bolívar y Oviedo, Ibarra, Ecuador',
   cantons: ['Ibarra', 'Antonio Ante', 'Otavalo', 'Cotacachi', 'Urcuquí'],
-  // URL del webhook de n8n que guarda cada consulta en Google Sheets.
-  // Se define en .env como PUBLIC_FORM_WEBHOOK (ver .env.example y el README).
-  // Si queda vacío, el formulario arma el mensaje y lo abre en WhatsApp.
-  formEndpoint: import.meta.env.PUBLIC_FORM_WEBHOOK ?? '',
+  // Webhook de n8n (workflow «Landing -> Sheet») que guarda cada consulta en Google Sheets.
+  // No es secreta: viaja en el HTML. PUBLIC_FORM_WEBHOOK en .env solo sirve para cambiarla.
+  formEndpoint: import.meta.env.PUBLIC_FORM_WEBHOOK || 'https://n8n.ionoshub.net/webhook/mm-consultas',
 };
 
 export const partners = [

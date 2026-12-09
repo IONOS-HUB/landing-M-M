@@ -54,15 +54,9 @@ Los titulares y textos de cada sección están en **`src/pages/index.astro`**.
 
 ### Formulario de contacto
 
-El formulario (`src/components/ContactForm.astro`) es de un solo paso y envía cada consulta a un **webhook de n8n**, que la guarda como una fila en **Google Sheets**. Si el webhook no está configurado, el formulario abre WhatsApp con el mensaje ya escrito; si el envío falla, ofrece WhatsApp como alternativa.
+El formulario (`src/components/ContactForm.astro`) es de un solo paso y envía cada consulta a un **webhook de n8n**, que la guarda como una fila en **Google Sheets**. Si el envío falla, ofrece WhatsApp con el mensaje ya escrito como alternativa.
 
-**1. Configurar la URL del webhook.** Copia `.env.example` a `.env` y pega la URL de producción del webhook:
-
-```bash
-PUBLIC_FORM_WEBHOOK=https://tu-n8n.com/webhook/consultas-mira-montesdeoca
-```
-
-`.env` está en `.gitignore`. Vuelve a ejecutar `npm run build` después de cambiarla, y en el hosting define la misma variable.
+**1. URL del webhook.** Viene fija en `src/data/site.ts` (`https://n8n.ionoshub.net/webhook/mm-consultas`), así que el hosting no necesita configurar nada. Para probar con otro webhook, defínelo en `.env` como `PUBLIC_FORM_WEBHOOK` y vuelve a ejecutar `npm run build`.
 
 **2. Flujo en n8n:** workflow **Landing -> Sheet** (carpeta M&M) en `n8n.ionoshub.net`, webhook `POST /webhook/mm-consultas`:
 
