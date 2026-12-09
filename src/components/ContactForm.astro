@@ -143,23 +143,16 @@ import { site, areas } from '../data/site';
     };
 
     // Fila para Google Sheets: una clave por columna, en el orden de la hoja.
-    const toRow = (v: ReturnType<typeof validate>) => {
-      const q = new URLSearchParams(location.search);
-      return {
-        fecha: new Date().toISOString(),
-        nombre: v.nombre,
-        whatsapp: v.tel,
-        canton: v.canton,
-        asunto: v.area,
-        mensaje: v.msg,
-        autoriza_contacto: 'Sí',
-        origen: 'Formulario web',
-        pagina: location.origin + location.pathname,
-        utm_source: q.get('utm_source') || '',
-        utm_medium: q.get('utm_medium') || '',
-        utm_campaign: q.get('utm_campaign') || '',
-      };
-    };
+    const toRow = (v: ReturnType<typeof validate>) => ({
+      fecha: new Date().toISOString(),
+      nombre: v.nombre,
+      whatsapp: v.tel,
+      canton: v.canton,
+      asunto: v.area,
+      mensaje: v.msg,
+      autoriza_contacto: 'Sí',
+      origen: 'Formulario web',
+    });
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();

@@ -12,7 +12,7 @@ import {
   areas,
   steps,
   values,
-  faqs,
+  faqGroups,
   testimonials,
   gallery,
   situations,
@@ -100,7 +100,7 @@ const schema = {
         <div class="hero-copy">
           <p class="hero-gift">
             <Icon name="gift" class="ico" />
-            <span>Analizamos tu caso sin costo. Escríbenos por WhatsApp.</span>
+            <span>Consulta tu caso sin costo. Escríbenos por WhatsApp.</span>
           </p>
           <h1 id="hero-title">
             Donde la experiencia jurídica se convierte en estrategia de defensa
@@ -415,9 +415,6 @@ const schema = {
             Respuestas generales para orientarte. Tu caso concreto lo revisamos
             contigo en la primera consulta gratis.
           </p>
-          <p class="faq-note">
-            <span class="ph">Respuestas en borrador</span>
-          </p>
           <a
             class="btn btn-solid"
             href={waLink(
@@ -432,17 +429,39 @@ const schema = {
           </a>
         </div>
         <div class="faq-list">
-          {faqs.map((f, i) => (
-            <details class="faq-item" name="faq">
-              <summary>
-                <span class="faq-n" aria-hidden="true">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <span class="faq-q">{f.q}</span>
-                <span class="faq-toggle" aria-hidden="true"></span>
-              </summary>
-              <p class="faq-a">{f.a}</p>
-            </details>
+          <div class="faq-tabs" role="tablist" aria-label="Tipos de preguntas">
+            {faqGroups.map((g, i) => (
+              <button
+                type="button"
+                role="tab"
+                id={`faq-tab-${i}`}
+                aria-controls={`faq-panel-${i}`}
+                aria-selected={String(i === 0)}
+                tabindex={i === 0 ? 0 : -1}
+              >
+                {g.title}
+              </button>
+            ))}
+          </div>
+          {faqGroups.map((g, i) => (
+            <div
+              class="faq-panel"
+              role="tabpanel"
+              id={`faq-panel-${i}`}
+              aria-labelledby={`faq-tab-${i}`}
+              hidden={i !== 0}
+            >
+              {g.items.map((f) => (
+                <details class="faq-item" name="faq">
+                  <summary>
+                    <span class="faq-n" aria-hidden="true"></span>
+                    <span class="faq-q">{f.q}</span>
+                    <span class="faq-toggle" aria-hidden="true"></span>
+                  </summary>
+                  <p class="faq-a">{f.a}</p>
+                </details>
+              ))}
+            </div>
           ))}
         </div>
       </div>
@@ -635,5 +654,27 @@ const schema = {
       );
       items.forEach((s) => io.observe(s));
     }
+
+    // Preguntas: pestañas por tipo, también con las flechas del teclado.
+    const tabs = [
+      ...document.querySelectorAll<HTMLButtonElement>(".faq-tabs [role=tab]"),
+    ];
+    const selectTab = (tab: HTMLButtonElement) =>
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")!)!.hidden = !on;
+      });
+    tabs.forEach((t, i) => {
+      t.addEventListener("click", () => selectTab(t));
+      t.addEventListener("keydown", (e) => {
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (!step) return;
+        const next = tabs[(i + step + tabs.length) % tabs.length];
+        selectTab(next);
+        next.focus();
+      });
+    });
   </script>
 </Base>

@@ -93,52 +93,72 @@ export const areas = [
   { name: 'Derecho Constitucional', items: 'Garantías jurisdiccionales, vulneración de derechos, acciones de protección y defensa constitucional' },
 ];
 
-// Preguntas frecuentes tal como las dio el cliente. Las respuestas son
-// borradores generales: los socios deben validarlas antes de publicar.
-export const faqs = [
+// Preguntas frecuentes tal como las dio el cliente, agrupadas por tipo. Las
+// respuestas son borradores generales: los socios deben validarlas antes de publicar.
+export const faqGroups = [
   {
-    q: '¿Lo que cuento queda en reserva?',
-    a: 'Sí. La discreción absoluta es uno de nuestros valores: lo que nos cuentas queda entre tú y tu abogado.',
+    title: 'Antes de la consulta',
+    items: [
+      {
+        q: '¿Lo que cuento queda en reserva?',
+        a: 'Sí. La discreción absoluta es uno de nuestros valores: lo que nos cuentas queda entre tú y tu abogado.',
+      },
+      {
+        q: '¿Cuánto me va a costar y cuánto tiempo va a tomar?',
+        a: 'Cada caso es distinto, por eso no publicamos precios. Los honorarios y los tiempos estimados los conversamos en la primera consulta, antes de que tomes cualquier decisión.',
+      },
+      {
+        q: '¿Qué necesito para este trámite y qué documentos debo llevar?',
+        a: 'Cuéntanos qué trámite necesitas y te enviamos la lista de documentos antes de la cita, para que no pierdas viajes.',
+      },
+    ],
   },
   {
-    q: '¿Vale la pena demandar o mejor llego a un acuerdo?',
-    a: 'Depende de lo que está en juego, de las pruebas que tengas y de lo que estés dispuesto a sostener en el tiempo. En la primera consulta revisamos tu situación y te explicamos con honestidad las ventajas y los riesgos de cada camino.',
+    title: 'Decidir tu caso',
+    items: [
+      {
+        q: '¿Vale la pena demandar o mejor llego a un acuerdo?',
+        a: 'Depende de lo que está en juego, de las pruebas que tengas y de lo que estés dispuesto a sostener en el tiempo. En la primera consulta revisamos tu situación y te explicamos con honestidad las ventajas y los riesgos de cada camino.',
+      },
+      {
+        q: '¿Qué pasa si pierdo? ¿Qué riesgo tengo?',
+        a: 'Te lo decimos claro desde el inicio, aunque no sea lo que quieres oír. Conocer los riesgos te permite decidir con información y no a ciegas.',
+      },
+      {
+        q: '¿Puedo resolverlo sin ir a juicio?',
+        a: 'Muchas veces sí: por acuerdo entre las partes, mediación o trámites notariales. Cuando hay un camino sin juicio que te conviene, te lo proponemos.',
+      },
+    ],
   },
   {
-    q: '¿Cuánto me va a costar y cuánto tiempo va a tomar?',
-    a: 'Cada caso es distinto, por eso no publicamos precios. Los honorarios y los tiempos estimados los conversamos en la primera consulta, antes de que tomes cualquier decisión.',
+    title: 'Plazos y documentos',
+    items: [
+      {
+        q: 'Me llegó una notificación o citación, ¿qué debo hacer y qué plazo tengo?',
+        a: 'No la ignores. Los plazos pueden ser cortos y dependen del tipo de proceso. Escríbenos cuanto antes con una foto del documento y te orientamos sobre los siguientes pasos.',
+      },
+      {
+        q: '¿Esto prescribe? ¿Todavía estoy a tiempo?',
+        a: 'Muchas acciones legales tienen plazos para ejercerse, y varían según el caso. Por eso es importante consultar pronto: revisamos tu situación y te decimos si todavía estás a tiempo.',
+      },
+      {
+        q: '¿Puedo firmar esto o me compromete a algo?',
+        a: 'Antes de firmar un contrato, un acuerdo o cualquier documento importante, conviene que un abogado lo revise. Te explicamos qué obligaciones asumes y qué conviene cambiar.',
+      },
+    ],
   },
   {
-    q: '¿Qué pasa si pierdo? ¿Qué riesgo tengo?',
-    a: 'Te lo decimos claro desde el inicio, aunque no sea lo que quieres oír. Conocer los riesgos te permite decidir con información y no a ciegas.',
-  },
-  {
-    q: 'Me llegó una notificación o citación, ¿qué debo hacer y qué plazo tengo?',
-    a: 'No la ignores. Los plazos pueden ser cortos y dependen del tipo de proceso. Escríbenos cuanto antes con una foto del documento y te orientamos sobre los siguientes pasos.',
-  },
-  {
-    q: '¿Puedo firmar esto o me compromete a algo?',
-    a: 'Antes de firmar un contrato, un acuerdo o cualquier documento importante, conviene que un abogado lo revise. Te explicamos qué obligaciones asumes y qué conviene cambiar.',
-  },
-  {
-    q: '¿Cómo protejo mis bienes, mi negocio o mi herencia?',
-    a: 'Hay herramientas legales para ordenar y proteger tu patrimonio, y la mejor depende de tu situación familiar y económica. Lo analizamos contigo caso por caso.',
-  },
-  {
-    q: '¿Qué necesito para este trámite y qué documentos debo llevar?',
-    a: 'Cuéntanos qué trámite necesitas y te enviamos la lista de documentos antes de la cita, para que no pierdas viajes.',
-  },
-  {
-    q: '¿Esto prescribe? ¿Todavía estoy a tiempo?',
-    a: 'Muchas acciones legales tienen plazos para ejercerse, y varían según el caso. Por eso es importante consultar pronto: revisamos tu situación y te decimos si todavía estás a tiempo.',
-  },
-  {
-    q: '¿Puedo resolverlo sin ir a juicio?',
-    a: 'Muchas veces sí: por acuerdo entre las partes, mediación o trámites notariales. Cuando hay un camino sin juicio que te conviene, te lo proponemos.',
-  },
-  {
-    q: '¿Qué pasa con mis hijos, la casa o el negocio mientras avanza el proceso?',
-    a: 'Existen medidas que protegen a tus hijos y a tus bienes mientras se resuelve el caso. Te explicamos cuáles aplican a tu situación y cómo pedirlas.',
+    title: 'Familia y patrimonio',
+    items: [
+      {
+        q: '¿Cómo protejo mis bienes, mi negocio o mi herencia?',
+        a: 'Hay herramientas legales para ordenar y proteger tu patrimonio, y la mejor depende de tu situación familiar y económica. Lo analizamos contigo caso por caso.',
+      },
+      {
+        q: '¿Qué pasa con mis hijos, la casa o el negocio mientras avanza el proceso?',
+        a: 'Existen medidas que protegen a tus hijos y a tus bienes mientras se resuelve el caso. Te explicamos cuáles aplican a tu situación y cómo pedirlas.',
+      },
+    ],
   },
 ];
 
