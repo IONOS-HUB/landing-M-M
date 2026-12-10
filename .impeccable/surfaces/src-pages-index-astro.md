@@ -14,7 +14,7 @@ Audience: personas y familias de Ibarra con un asunto civil o de familia, mayorm
 
 THESIS: Un caso de familia se teje hilo a hilo con el cliente; la página es la tela que se construye. Rechaza el bufete estándar (foto de socios + tarjetas de servicios + dorado).
 
-OWN-WORLD: Algodón índigo (#0b1f5c / #093287) como suelo del hero, del proceso y del cierre; algodón crudo frío (#f4f6f9) en secciones de lectura. Urdimbre: filetes verticales finos que son la retícula de columnas. Trama: bandas tejidas en los azules de la marca (#0082ff, #3abefd) que separan secciones. Quattrocento para titulares, Quattrocento Sans para texto. Placeholders como celdas fantasma de hilo punteado. Botones de esquina recta, borde de hilo.
+OWN-WORLD: Algodón azul acero (#33496a / #41639a) como suelo del hero, del proceso y del cierre; algodón crudo frío (#f4f6f9) en secciones de lectura. Urdimbre: filetes verticales finos que son la retícula de columnas. Trama: bandas tejidas en los azules de la marca (#5f82b3, #9cc3ec) que separan secciones. Quattrocento para titulares, Quattrocento Sans para texto. Placeholders como celdas fantasma de hilo punteado. Botones de esquina recta, borde de hilo.
 
 STORY: El visitante entiende que es un estudio de Ibarra dedicado a civil y familia, cree que lo acompañarán paso a paso con trato directo, y escribe por WhatsApp.
 

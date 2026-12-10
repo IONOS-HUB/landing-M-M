@@ -1,22 +1,22 @@
 ---
 name: Estudio Jurídico Mira & Montesdeoca
-description: Telar de Imbabura. Algodón índigo, urdimbre de retícula y trama en los azules de la marca.
+description: Telar de Imbabura. Algodón teñido en azul acero (#33496a), urdimbre de retícula y trama en sus tonos.
 colors:
-  indigo-950: "#050f33"
-  indigo-900: "#071746"
-  indigo-800: "#0b1f5c"
-  navy: "#093287"
-  weft-cobalt: "#0b56c4"
-  blue: "#0082ff"
-  weft-azure: "#1aa0fb"
-  sky: "#3abefd"
+  indigo-950: "#1d2a3e"
+  indigo-900: "#26384f"
+  indigo-800: "#33496a"
+  navy: "#41639a"
+  weft-cobalt: "#5072a6"
+  blue: "#5f82b3"
+  weft-azure: "#7fa3d0"
+  sky: "#9cc3ec"
   cotton: "#f4f6f9"
   white: "#ffffff"
-  ink: "#0d1733"
-  ink-soft: "#3c4867"
+  ink: "#1b2638"
+  ink-soft: "#4a576d"
   line: "#d9dfea"
-  on-indigo: "#eef3ff"
-  on-indigo-soft: "#b3c3ec"
+  on-indigo: "#eef2f8"
+  on-indigo-soft: "#bccadd"
 typography:
   display:
     fontFamily: "DM Serif Display, Georgia, serif"
@@ -138,10 +138,10 @@ Motion is the loom at work: bands reveal by clipping left to right like a shuttl
 
 ## Colors
 
-A monochrome blue world: deep indigos for ground, the logo's navy-to-sky gradient for weft and accent, cool cotton for reading.
+A monochrome steel-blue world (hue ~216°): the client's chosen steel blue #33496a is the dark ground, darker steps of the same hue carry header and footer, lighter and slightly more saturated steps carry accents, and cool cotton carries reading. The ground stays muted; accents earn their place by lightness and a touch more chroma, never by a new hue.
 
 ### Primary
-- **Brand Navy** (navy): the weft's base thread, the index-scale area names, ledger labels, link-thread on cotton, ghost-cell tags, scrollbar thumb.
+- **Brand Navy** (navy): the weft's base thread, the index-scale area names, ledger labels, link-thread on cotton, FAQ numerals, ghost-cell tags, scrollbar thumb, and the hover face of dark buttons. It sits one clear step lighter and bluer than the ground (1.5:1 against it) so a hover from ground to navy is visible.
 - **Signal Sky** (sky): the hottest thread. Focus ring, selection, CTA hover, step numerals, nav underline on hover, the floating button's border and icon.
 
 ### Secondary
@@ -159,7 +159,7 @@ A monochrome blue world: deep indigos for ground, the logo's navy-to-sky gradien
 - **On-Indigo** (on-indigo) / **On-Indigo Soft** (on-indigo-soft): text and secondary copy on indigo grounds; headings on indigo go to pure white.
 
 ### Named Rules
-**The Logo Gradient Rule.** Every accent blue comes from the logo's own gradient (navy, cobalt, blue, azure, sky). No other hue enters the system; there is no gold, no warm accent.
+**The One Hue Rule.** Every color is a step of the steel-blue ramp (indigo-950 → indigo-800 → navy → cobalt → blue → azure → sky) or a cool neutral. No other hue enters the system; there is no gold, no warm accent. Brand Blue is for icons, borders and focus only: at 3.6:1 on cotton it never carries text.
 
 **The Two Grounds Rule.** A section is either indigo cotton or raw cotton. Indigo is for conviction (hero, process, close); cotton is for reading and evidence.
 
@@ -206,7 +206,7 @@ Flat by construction: depth comes from the two grounds and from weave texture (f
 - **Mark lift** (`filter: drop-shadow(0 30px 40px rgb(0 0 0 / 0.35))`): the woven isotipo in the hero.
 - **Loom drop** (`box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.7)`): the process loom.
 - **Header settle** (`box-shadow: 0 10px 30px -18px rgb(0 0 0 / 0.6)`): fixed header once scrolled.
-- **Float** (`box-shadow: 0 12px 28px -10px rgb(5 15 51 / 0.55)`): floating WhatsApp button.
+- **Float** (`box-shadow: 0 12px 28px -10px rgb(29 42 62 / 0.55)`): floating WhatsApp button.
 
 ### Named Rules
 **The Flat Cloth Rule.** Cards, cells, lists and buttons are flat. Shadows are soft, negative-spread and dark-blue/black, reserved for the mark, the loom and fixed chrome.
@@ -221,7 +221,7 @@ Square corners everywhere: buttons, ghost cells, map frame, loom, menu button (0
 Square, white, stitched.
 - **Shape:** square (0) with a 1px solid edge and a 1px dashed outline offset 4px, the "thread border".
 - **Primary (WhatsApp CTA):** white face, indigo-800 label, navy icon, label typography, 1.1rem 1.6rem (large) or 0.7rem 1rem (small). One per section at most; it is the only filled button.
-- **Hover / Focus:** face, edge and dashed outline all turn sky with indigo-950 text (0.25s ease-out); active lightens to #8fdaff. Focus uses the global 2px sky ring offset 3px.
+- **Hover / Focus:** face, edge and dashed outline all turn sky with indigo-950 text (0.25s ease-out); active lightens to #c2d5ec. Focus uses the global 2px sky ring offset 3px.
 - **Floating:** indigo-800 face, white label, 1px sky edge with dashed sky outline offset 3px; appears after 70% of the hero has scrolled; hover to navy.
 
 ### Link-thread
